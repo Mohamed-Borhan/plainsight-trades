@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T12:57:57Z",
+  "generatedAt": "2026-11-27T12:47:52Z",
   "lastCheckedDate": "2026-11-25",
   "automation": {
     "stage": 1,
@@ -25,8 +25,8 @@
     "purchases": 550,
     "sales": 1950,
     "reviewNeeded": 200,
-    "newThisRun": 98,
-    "indexDaysChecked": 4
+    "newThisRun": 0,
+    "indexDaysChecked": 3
   },
   "transactions": [
     {
