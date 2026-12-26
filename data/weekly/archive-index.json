@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T18:21:28Z",
+  "generatedAt": "2026-12-26T18:49:25Z",
   "editions": [
+    {
+      "editionDate": "2026-12-26",
+      "periodStart": "2026-12-20",
+      "periodEnd": "2026-12-26",
+      "status": "published",
+      "path": "data/weekly/2026-12-26.json",
+      "counts": {
+        "qualifyingPurchases": 34,
+        "notableSales": 154,
+        "clusters": 4,
+        "reviewNeeded": 40
+      }
+    },
     {
       "editionDate": "2026-12-19",
       "periodStart": "2026-12-13",
